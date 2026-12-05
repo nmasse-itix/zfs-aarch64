@@ -289,8 +289,8 @@
 
 Summary: Library providing a simple virtualization API
 Name: libvirt
-Version: 12.9.0
-Release: 1%{?dist}
+Version: 12.10.0
+Release: 3%{?dist}
 License: GPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND OFL-1.1
 URL: https://libvirt.org/
 
@@ -298,6 +298,7 @@ URL: https://libvirt.org/
     %define mainturl stable_updates/
 %endif
 Source: https://download.libvirt.org/%{?mainturl}libvirt-%{version}.tar.xz
+Patch: 0001-src-fix-permissions-on-dnsmasq-hosts-files.patch
 
 %if %{with_libvirtd}
 Requires: libvirt-daemon = %{version}-%{release}
@@ -2738,6 +2739,15 @@ exit 0
 
 
 %changelog
+* Thu Dec  3 2026 Daniel P. Berrangé <berrange@redhat.com> - 12.10.0-3
+- Fix dnsmasq hosts file permissions
+
+* Tue Dec 01 2026 Richard W.M. Jones <rjones@redhat.com> - 12.10.0-2
+- Rebuild for xen 4.22.1
+
+* Tue Dec 01 2026 Cole Robinson <crobinso@redhat.com> - 12.10.0-1
+- Update to 12.10.0 release
+
 * Mon Nov 02 2026 Cole Robinson <crobinso@redhat.com> - 12.9.0-1
 - Update to 12.9.0 release
 
