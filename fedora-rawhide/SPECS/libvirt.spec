@@ -290,7 +290,7 @@
 Summary: Library providing a simple virtualization API
 Name: libvirt
 Version: 12.10.0
-Release: 5%{?dist}
+Release: 6%{?dist}
 License: GPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND OFL-1.1
 URL: https://libvirt.org/
 
@@ -2739,6 +2739,9 @@ exit 0
 
 
 %changelog
+* Wed Dec 16 2026 Cole Robinson <crobinso@redhat.com> - 12.10.0-6
+- Rebuild for xen 4.22.1 (third times the charm)
+
 * Tue Dec 15 2026 Richard W.M. Jones <rjones@redhat.com> - 12.10.0-5
 - Rebuild for xen 4.22.1 (second time)
 
